@@ -1,0 +1,36 @@
+# Villanueva de Oscos 3D (Villanueva de Oscos en 3D)
+
+> Paseo virtual gratuito en 3D por Villanueva de Oscos (Los Oscos, Asturias, España). Se recorre a pie o se ve desde el aire, en el navegador del móvil o del ordenador, sin instalar nada.
+
+- Autor: Álvaro Alonso Candial. Proyecto personal, no oficial.
+- Publicado: 29 de diciembre de 2026. Última revisión: 29 de diciembre de 2026.
+- Datos: Catastro, Instituto Geográfico Nacional y OpenStreetMap. Las fachadas son orientativas.
+
+## Páginas
+- [Paseo en 3D](https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/): entrada al pueblo
+- [Qué ver en Villanueva de Oscos](https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/): guía con plano, fichas, preguntas y fuentes
+
+## Lugares
+- Monasterio de Santa María: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#monasterio-de-santa-maria
+- Iglesia de Santa María: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#iglesia-de-santa-maria
+- Ayuntamiento: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#ayuntamiento
+- Ecomuseo del Pan: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#ecomuseo-del-pan
+
+## Preguntas frecuentes
+### ¿Dónde está Villanueva de Oscos?
+En el occidente de Asturias, en la comarca de Los Oscos, a unos 185 km de Oviedo.
+
+### ¿Cuántos habitantes tiene Villanueva de Oscos?
+247 habitantes a 1 de enero de 2026, según el INE (Instituto Nacional de Estadística).
+
+### ¿Qué fiestas hay en Villanueva de Oscos?
+En Semana Santa se celebra el Viacrucis Viviente, y en agosto la Festa dos Frailes, con mercado tradicional y actividades en el monasterio.
+
+### ¿Cómo se ve Villanueva de Oscos en 3D?
+Entra en Villanueva de Oscos 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, mirar alrededor, ver el pueblo desde el aire y elegir dónde bajar. Es gratis y no hay que instalar nada.
+
+### ¿Qué se puede visitar en el paseo virtual?
+El exterior del monasterio de Santa María y de su iglesia, el Ayuntamiento y las calles del pueblo.
+
+### ¿Es una web oficial?
+No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. Para horarios y visitas, consulta con el Ayuntamiento.
