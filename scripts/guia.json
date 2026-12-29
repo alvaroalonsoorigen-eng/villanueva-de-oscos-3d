@@ -4,17 +4,19 @@
  "color": "#3f6472",
  "carpeta": "que-ver-en-villanueva-de-oscos",
  "titulo": "Qué ver en Villanueva de Oscos: guía y paseo en 3D",
- "descripcion": "Qué ver en Villanueva de Oscos (Asturias): monasterio de Santa María, iglesia, Ecomuseo del Pan, fiestas y paseo virtual en 3D por el pueblo.",
- "entradilla": "Villanueva de Oscos es un concejo del occidente de Asturias, en la comarca de Los Oscos, dentro de la reserva de la biosfera Río Eo, Oscos y Tierras de Burón. Estos son sus lugares principales. Los que tienen enlace te dejan delante, en el paseo en 3D, desde el móvil o el ordenador.",
+ "descripcion": "Qué ver en Villanueva de Oscos (Asturias): monasterio de Santa María, Ecomuseo del Pan, ferrería, minas, cascadas, rutas, fiestas, cómo llegar y paseo 3D.",
+ "entradilla": "Villanueva de Oscos es un concejo del occidente de Asturias, en la comarca de Los Oscos y dentro de la reserva de la biosfera Río Eo, Oscos y Tierras de Burón. Su capital creció junto a un monasterio del siglo XII. Alrededor hay aldeas de piedra y pizarra, minas antiguas y bosques de robles. Los lugares con enlace te dejan delante, en el paseo en 3D, que sigue en construcción.",
  "lugares": [
   {
    "id": "monasterio-de-santa-maria",
    "h": "Monasterio de Santa María",
    "pos": "8,-3,0&yaw=-34&pitch=8",
-   "alt": "Monasterio de Santa María recreado en 3D",
+   "alt": "Monasterio de Santa María de Villanueva de Oscos recreado en 3D",
    "tipo": "LandmarksOrHistoricalBuildings",
    "t": [
-    "Es el monumento principal del concejo. Conserva una iglesia románica del siglo XIII, un sepulcro medieval y un patio interior, según Turismo Asturias."
+    "Es el monumento principal del concejo y está declarado Bien de Interés Cultural, con categoría de monumento, desde 1991. Se fundó en el siglo XII con monjes benedictinos y pronto pasó a la orden del Císter. Turismo Asturias da como año de fundación 1137.",
+    "El edificio que se ve hoy es barroco, de los siglos XVII y XVIII, con muros de pizarra y un patio interior. En la portada oeste hay dos pilastras, un balcón y dos escudos: el de España y el de la orden. Tras la desamortización del siglo XIX pasó a manos civiles, y una parte sigue en ruina.",
+    "Las visitas guiadas cuestan 2 euros y piden cita previa en el 985 626 219, según el Ayuntamiento. También hay un recorrido por libre de unos 45 minutos, con paneles y audioguías. Los días y las horas cambian según la época."
    ],
    "corto": "Monasterio"
   },
@@ -22,10 +24,11 @@
    "id": "iglesia-de-santa-maria",
    "h": "Iglesia de Santa María",
    "pos": "27,-77,0&yaw=-107&pitch=8",
-   "alt": "Iglesia de Santa María recreado en 3D",
+   "alt": "Iglesia de Santa María de Villanueva de Oscos recreada en 3D",
    "tipo": "Church",
    "t": [
-    "Es la iglesia del monasterio, de origen románico."
+    "Es la iglesia del monasterio y la parroquia del pueblo. Tiene tres naves, la central más alta, y una cabecera con tres ábsides. De la época medieval se conserva sobre todo la cabecera, porque el templo se reformó en los siglos XVII y XVIII, según la ficha de patrimonio del Principado.",
+    "Dentro está el sepulcro de Juan Álvarez Osorio, uno de los grandes benefactores del monasterio. El coro se apoya en un artesonado de madera del siglo XVII."
    ],
    "corto": "Santa María"
   },
@@ -33,10 +36,10 @@
    "id": "ayuntamiento",
    "h": "Ayuntamiento",
    "pos": "-40,-32,0&yaw=158&pitch=8",
-   "alt": "Ayuntamiento recreado en 3D",
+   "alt": "Ayuntamiento de Villanueva de Oscos recreado en 3D",
    "tipo": "CityHall",
    "t": [
-    "La casa consistorial está en el centro del pueblo."
+    "La casa consistorial está a menos de 100 metros del monasterio. Junto a ella empieza la Senda Verde del Agüeira. En otoño de 2026, el Ayuntamiento atendía aquí la información turística de miércoles a viernes por la mañana."
    ],
    "corto": "Ayuntamiento"
   },
@@ -44,18 +47,147 @@
    "id": "ecomuseo-del-pan",
    "h": "Ecomuseo del Pan",
    "pos": "",
-   "alt": "Ecomuseo del Pan recreado en 3D",
+   "alt": "Ecomuseo del Pan de Santa Eufemia, en Villanueva de Oscos",
    "tipo": "TouristAttraction",
    "t": [
-    "Está en la aldea de Santa Eufemia, en el mismo concejo."
+    "Está en la aldea de Santa Eufemia, a un kilómetro de la capital. Explica cómo se hace el pan, desde la siembra del cereal hasta el horno. Tiene una zona de siembra, una era, un hórreo, un molino y tres salas con aperos y herramientas.",
+    "La visita guiada cuesta 3 euros para adultos, y los menores de 10 años en familia entran gratis. Turismo Asturias lo marca como cerrado temporalmente, mientras que el Ayuntamiento publicó horario para octubre y noviembre de 2026. Llama antes de ir: 985 626 219."
    ],
    "corto": "Ecomuseo"
+  },
+  {
+   "id": "capilla-de-santa-eufemia",
+   "h": "Capilla de Santa Eufemia",
+   "pos": "",
+   "alt": "Capilla de Santa Eufemia, en Villanueva de Oscos",
+   "tipo": "Church",
+   "t": [
+    "Es una capilla popular de la aldea de Santa Eufemia, restaurada hace poco. El Ayuntamiento le atribuye un origen medieval. La construcción actual es barroca, de los siglos XVII y XVIII."
+   ],
+   "corto": "Capilla"
+  },
+  {
+   "id": "ferreria-de-santa-eufemia",
+   "h": "Ferrería de Santa Eufemia",
+   "pos": "",
+   "alt": "Ferrería de Santa Eufemia, en Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "El trabajo del hierro fue una de las industrias de Los Oscos en los siglos XVII y XVIII. La antigua ferrería es hoy un taller de forja, con visitas, demostraciones y talleres.",
+    "Se visita con cita previa. El teléfono y las redes del taller están en la página «Qué visitar» del Ayuntamiento."
+   ],
+   "corto": "Ferrería"
+  },
+  {
+   "id": "martul",
+   "h": "Martul y la Casona de los Guzmán",
+   "pos": "",
+   "alt": "Aldea de Martul, en Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Martul es una de las cuatro parroquias del concejo. Su edificio más destacado es la Casona de los Guzmán, que el Ayuntamiento cita entre las casonas del concejo.",
+    "En la aldea está también el Refugio de la Arquitectura Desnuda, una exposición sobre la recuperación de la arquitectura de Los Oscos y la obra del arquitecto Félix Gordillo. El Ayuntamiento lo da como cerrado temporalmente."
+   ],
+   "corto": "Martul"
+  },
+  {
+   "id": "san-cristobal",
+   "h": "San Cristóbal",
+   "pos": "",
+   "alt": "Aldea de San Cristóbal, en Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Es una aldea con casas tradicionales de piedra, pizarra y madera, y con una capilla barroca. Desde la capilla se ve el valle del río Ahío. De aquí sale la Ruta del Silencio."
+   ],
+   "corto": "San Cristóbal"
+  },
+  {
+   "id": "morlongo",
+   "h": "Morlongo: cascada y castro",
+   "pos": "",
+   "alt": "Aldea de Morlongo, en Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "La cascada de Morlongo es una de las que Turismo Asturias recomienda visitar en la comarca Oscos-Eo.",
+    "Cerca está la Pena del Castro, uno de los dos castros más conocidos del concejo. El otro es el del Castelo. En la zona, estos poblados fortificados aparecen hacia el siglo IV antes de Cristo."
+   ],
+   "corto": "Morlongo"
+  },
+  {
+   "id": "minas-de-villanueva",
+   "h": "Minas de As Cárquivas, Busdemouros y Pena Tascón",
+   "pos": "",
+   "alt": "Minas históricas de Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "El Ayuntamiento ha recuperado tres minas de épocas distintas. En As Cárquivas se sacó oro en época romana: quedan tres cortes a cielo abierto y una galería. En Busdemouros se extrajo hierro y cobre en los siglos XVIII y XIX.",
+    "Pena Tascón, cerca de Ovellariza, dio hierro, plomo y zinc, y se abandonó en 1957. Allí se ven el cargadero, las vagonetas, la vía y las galerías."
+   ],
+   "corto": "Minas"
+  },
+  {
+   "id": "ruta-de-los-bosques",
+   "h": "Ruta de los Bosques",
+   "pos": "",
+   "alt": "Ruta de los Bosques de Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Es un paseo circular y fácil que sale de la capital y pasa por Santa Eufemia, el caserío abandonado de Abilleira y el robledal de Pacios. Turismo Asturias le da 7 km, y el Ayuntamiento, 8 km y unas 2 horas y 45 minutos."
+   ],
+   "corto": "Ruta de los Bosques"
+  },
+  {
+   "id": "senda-verde-del-agueira",
+   "h": "Senda Verde del Agüeira",
+   "pos": "",
+   "alt": "Senda Verde del Agüeira, en Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Es la ruta PR-AS 241 (sendero de pequeño recorrido de Asturias). Suma entre 14 y 15 km y unas 5 horas. Sale del Ayuntamiento y pasa por Santa Eufemia, varias brañas, el lavadero de San Mamed y Pacios.",
+    "Quien tenga poco tiempo puede hacer solo el tramo corto, de unos 2 km. Empieza junto al monasterio y sube hasta Ovellariza."
+   ],
+   "corto": "Senda del Agüeira"
+  },
+  {
+   "id": "ruta-del-silencio",
+   "h": "Ruta del Silencio y cascadas",
+   "pos": "",
+   "alt": "Ruta del Silencio, en Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Es la ruta PR-AS 209, circular, de entre 11 y 12 km y unas 5 horas, con dificultad alta. Sale de San Cristóbal y pasa por Mourelle, deshabitada, y por El Brusquete, abandonada.",
+    "Turismo Asturias destaca dos cascadas: la de Celón, de unos 50 metros, y la de Picón, de unos 60. El acceso a la de Celón se complica con el suelo mojado."
+   ],
+   "corto": "Ruta del Silencio"
+  },
+  {
+   "id": "carbayal-de-salgueiras",
+   "h": "Carbayal de Salgueiras",
+   "pos": "",
+   "alt": "Robledal de Salgueiras, en Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Es un robledal con ejemplares de gran tamaño. La ruta circular tiene 7 km, es de dificultad baja y dura unas 2 horas. Empieza junto a la capilla de Salgueiras, en la carretera AS-27, a 6 km de la capital, y pasa por Xestoso."
+   ],
+   "corto": "Carbayal"
+  },
+  {
+   "id": "como-llegar",
+   "h": "Cómo llegar a Villanueva de Oscos",
+   "pos": "",
+   "alt": "Carretera de acceso a Villanueva de Oscos",
+   "tipo": "TouristAttraction",
+   "t": [
+    "En coche, la referencia es Vegadeo. Desde allí son unos 25 km por la AS-11, que sube al puerto de la Garganta y baja hasta el pueblo. Algunas páginas oficiales siguen llamando AS-13 a este último tramo.",
+    "Desde Oviedo son unos 165 km por la autovía del Cantábrico (A-8) y Vegadeo. En transporte público, confirma líneas, días y horarios antes de viajar."
+   ],
+   "corto": "Cómo llegar"
   }
  ],
  "preguntas": [
   [
    "¿Dónde está Villanueva de Oscos?",
-   "En el occidente de Asturias, en la comarca de Los Oscos, a unos 185 km de Oviedo."
+   "En el occidente de Asturias, en la comarca de Los Oscos. Limita, entre otros, con Vegadeo, Castropol, Taramundi, San Martín de Oscos y Santa Eulalia de Oscos. La capital está a unos 650 metros de altitud."
   ],
   [
    "¿Cuántos habitantes tiene Villanueva de Oscos?",
@@ -63,22 +195,50 @@
   ],
   [
    "¿Qué fiestas hay en Villanueva de Oscos?",
-   "En Semana Santa se celebra el Viacrucis Viviente, y en agosto la Festa dos Frailes, con mercado tradicional y actividades en el monasterio."
+   "Las dos citas más conocidas son el Vía Crucis Viviente, el Jueves Santo, y la Festa dos Frailes, a principios de agosto. El Vía Crucis es Fiesta de Interés Turístico del Principado de Asturias, y participan los vecinos. La Festa dos Frailes llena el monasterio de música, arte y patrimonio. Consulta las fechas de cada año con el Ayuntamiento."
+  ],
+  [
+   "¿Cómo se llega a Villanueva de Oscos?",
+   "En coche, por la A-8 hasta Vegadeo y, desde allí, unos 25 km por la AS-11 y el puerto de la Garganta. Desde Oviedo son unos 165 km por este camino. Wikipedia da 185 km, sin detallar el recorrido."
+  ],
+  [
+   "¿Qué ver en Villanueva de Oscos en un día?",
+   "El monasterio de Santa María y su iglesia, en la capital, y el Ecomuseo del Pan, la capilla y la ferrería de Santa Eufemia, a un kilómetro. Con más tiempo puedes añadir la cascada de Morlongo, una de las minas o la Ruta de los Bosques. Pide cita antes para las visitas guiadas."
+  ],
+  [
+   "¿Qué rutas a pie hay en Villanueva de Oscos?",
+   "La Ruta de los Bosques, la Senda Verde del Agüeira, la Ruta del Silencio y la del Carbayal de Salgueiras, entre otras. La más corta es la de As Zarras: 3,5 km, desde Santa Eufemia. La más exigente es la del Silencio, con dificultad alta. Antes de salir, mira el estado del camino y el tiempo."
   ],
   [
    "¿Cómo se ve Villanueva de Oscos en 3D?",
-   "Entra en Villanueva de Oscos 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, mirar alrededor, ver el pueblo desde el aire y elegir dónde bajar. Es gratis y no hay que instalar nada."
-  ],
-  [
-   "¿Qué se puede visitar en el paseo virtual?",
-   "El exterior del monasterio de Santa María y de su iglesia, el Ayuntamiento y las calles del pueblo."
+   "Entra en Villanueva de Oscos 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, ver el pueblo desde el aire y elegir dónde bajar. Se ven por fuera el monasterio, su iglesia y el Ayuntamiento. El modelo sigue en construcción y muchas fachadas son orientativas. Es gratis y no hay que instalar nada."
   ],
   [
    "¿Es una web oficial?",
-   "No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. Para horarios y visitas, consulta con el Ayuntamiento."
+   "No. Es un proyecto personal hecho con datos abiertos, y las fachadas son una recreación orientativa. La web oficial del Ayuntamiento es villanuevadeoscos.es. Para horarios y visitas, consulta allí o llama al 985 626 219."
   ]
  ],
  "fuentes": [
+  [
+   "Ayuntamiento de Villanueva de Oscos: qué visitar",
+   "https://www.villanuevadeoscos.es/que-visitar"
+  ],
+  [
+   "Ayuntamiento de Villanueva de Oscos: historia",
+   "https://www.villanuevadeoscos.es/historia"
+  ],
+  [
+   "Ayuntamiento de Villanueva de Oscos: localización",
+   "https://www.villanuevadeoscos.es/localizacion"
+  ],
+  [
+   "Ayuntamiento de Villanueva de Oscos: rutas de senderismo",
+   "https://www.villanuevadeoscos.es/rutas-de-senderismo"
+  ],
+  [
+   "Principado de Asturias: ficha de Bien de Interés Cultural del monasterio (PDF)",
+   "https://sig.asturias.es/hipervinculos/Bienes_Interes_Cultural/Fichas_BICs/750414001000BIC.pdf"
+  ],
   [
    "Turismo Asturias: monasterio de Santa María",
    "https://www.turismoasturias.es/es/descubre/cultura/patrimonio-religioso/santa-maria-de-villanueva"
@@ -88,12 +248,40 @@
    "https://www.turismoasturias.es/es/descubre/donde-ir/municipios/villanueva-de-oscos"
   ],
   [
-   "Wikipedia: Villanueva de Oscos",
-   "https://es.wikipedia.org/wiki/Villanueva_de_Oscos"
+   "Turismo Asturias: comarca Oscos-Eo",
+   "https://www.turismoasturias.es/es/organiza-tu-viaje/donde-ir/comarcas/oscos-eo"
+  ],
+  [
+   "Turismo Asturias: Ecomuseo del Pan",
+   "https://www.turismoasturias.es/es/descubre/cultura/museos-y-espacios-culturales/colecciones-museograficas/ecomuseo-del-pan"
+  ],
+  [
+   "Turismo Asturias: Vía Crucis Viviente",
+   "https://www.turismoasturias.es/es/descubre/fiestas-de-interes-turistico/via-crucis-viviente"
+  ],
+  [
+   "Turismo Asturias: Ruta de los Bosques",
+   "https://www.turismoasturias.es/es/senderismo/rutas/senderistas/ruta-de-los-bosques-de-villanueva-de-oscos"
+  ],
+  [
+   "Turismo Asturias: Senda Verde del Agüeira",
+   "https://www.turismoasturias.es/es/senderismo/rutas/senderistas/senda-verde-del-agueira"
+  ],
+  [
+   "Turismo Asturias: Ruta del Silencio",
+   "https://www.turismoasturias.es/es/senderismo/rutas/senderistas/ruta-del-silencio"
   ],
   [
    "INE: población por municipio, 1 de enero de 2026",
    "https://www.ine.es/jaxiT3/Tabla.htm?t=2886"
+  ],
+  [
+   "OpenStreetMap: calles y carreteras",
+   "https://www.openstreetmap.org/#map=14/43.3114/-6.9863"
+  ],
+  [
+   "Wikipedia: Villanueva de Oscos",
+   "https://es.wikipedia.org/wiki/Villanueva_de_Oscos"
   ]
  ],
  "geo": [
@@ -103,7 +291,8 @@
  "region": "Asturias",
  "mismo": [
   "https://es.wikipedia.org/wiki/Villanueva_de_Oscos",
-  "https://www.wikidata.org/wiki/Q240729"
+  "https://www.wikidata.org/wiki/Q240729",
+  "https://www.villanuevadeoscos.es/"
  ],
  "datos": [
   [
@@ -111,16 +300,16 @@
    "247"
   ],
   [
-   "Comarca",
-   "Los Oscos"
+   "Altitud",
+   "650 m"
   ],
   [
    "Festa dos Frailes",
    "Agosto"
   ],
   [
-   "Desde Oviedo",
-   "185 km"
+   "Desde Vegadeo",
+   "25 km"
   ]
  ],
  "comarca": "Los Oscos, Asturias",
@@ -139,12 +328,16 @@
   "h": "Villanueva de Oscos en 3D: así es el paseo virtual",
   "t": [
    "Villanueva de Oscos 3D es un paseo virtual gratuito por Villanueva de Oscos (Asturias). Se recorre a pie, a la altura de los ojos, o se ve desde el aire, en el navegador del móvil o del ordenador y sin instalar nada.",
-   "Las plantas de los edificios son las del Catastro, y las alturas y el relieve salen del Instituto Geográfico Nacional. Es una primera versión: las fachadas son orientativas y se irán detallando."
+   "El modelo sigue en construcción. Las plantas de los edificios son las del Catastro, y las alturas y el relieve salen del Instituto Geográfico Nacional. En esta primera versión muchas fachadas son orientativas, y se irán detallando por zonas, empezando por el centro."
   ],
   "ficha": [
    [
     "Qué es",
     "Recreación en 3D del pueblo, para recorrer a pie"
+   ],
+   [
+    "Estado",
+    "En construcción, primera versión"
    ],
    [
     "Precio",
@@ -171,7 +364,7 @@
  "seo": {
   "titulo": "Villanueva de Oscos en 3D: paseo virtual por el pueblo",
   "h1": "Villanueva de Oscos en 3D: un paseo virtual por el pueblo, en Asturias",
-  "descripcion": "Villanueva de Oscos en 3D: pasea a pie por el pueblo y su monasterio de Santa María desde el móvil o el ordenador. Gratis y sin instalar nada.",
+  "descripcion": "Villanueva de Oscos en 3D: pasea por el pueblo y su monasterio de Santa María desde el móvil o el ordenador. Gratis, sin instalar nada y en construcción.",
   "publicado": "2026-12-29"
  }
 }
