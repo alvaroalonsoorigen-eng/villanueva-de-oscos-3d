@@ -15,22 +15,39 @@
 - Iglesia de Santa María: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#iglesia-de-santa-maria
 - Ayuntamiento: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#ayuntamiento
 - Ecomuseo del Pan: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#ecomuseo-del-pan
+- Capilla de Santa Eufemia: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#capilla-de-santa-eufemia
+- Ferrería de Santa Eufemia: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#ferreria-de-santa-eufemia
+- Martul y la Casona de los Guzmán: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#martul
+- San Cristóbal: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#san-cristobal
+- Morlongo: cascada y castro: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#morlongo
+- Minas de As Cárquivas, Busdemouros y Pena Tascón: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#minas-de-villanueva
+- Ruta de los Bosques: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#ruta-de-los-bosques
+- Senda Verde del Agüeira: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#senda-verde-del-agueira
+- Ruta del Silencio y cascadas: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#ruta-del-silencio
+- Carbayal de Salgueiras: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#carbayal-de-salgueiras
+- Cómo llegar a Villanueva de Oscos: https://alvaroalonsoorigen-eng.github.io/villanueva-de-oscos-3d/que-ver-en-villanueva-de-oscos/#como-llegar
 
 ## Preguntas frecuentes
 ### ¿Dónde está Villanueva de Oscos?
-En el occidente de Asturias, en la comarca de Los Oscos, a unos 185 km de Oviedo.
+En el occidente de Asturias, en la comarca de Los Oscos. Limita, entre otros, con Vegadeo, Castropol, Taramundi, San Martín de Oscos y Santa Eulalia de Oscos. La capital está a unos 650 metros de altitud.
 
 ### ¿Cuántos habitantes tiene Villanueva de Oscos?
 247 habitantes a 1 de enero de 2026, según el INE (Instituto Nacional de Estadística).
 
 ### ¿Qué fiestas hay en Villanueva de Oscos?
-En Semana Santa se celebra el Viacrucis Viviente, y en agosto la Festa dos Frailes, con mercado tradicional y actividades en el monasterio.
+Las dos citas más conocidas son el Vía Crucis Viviente, el Jueves Santo, y la Festa dos Frailes, a principios de agosto. El Vía Crucis es Fiesta de Interés Turístico del Principado de Asturias, y participan los vecinos. La Festa dos Frailes llena el monasterio de música, arte y patrimonio. Consulta las fechas de cada año con el Ayuntamiento.
+
+### ¿Cómo se llega a Villanueva de Oscos?
+En coche, por la A-8 hasta Vegadeo y, desde allí, unos 25 km por la AS-11 y el puerto de la Garganta. Desde Oviedo son unos 165 km por este camino. Wikipedia da 185 km, sin detallar el recorrido.
+
+### ¿Qué ver en Villanueva de Oscos en un día?
+El monasterio de Santa María y su iglesia, en la capital, y el Ecomuseo del Pan, la capilla y la ferrería de Santa Eufemia, a un kilómetro. Con más tiempo puedes añadir la cascada de Morlongo, una de las minas o la Ruta de los Bosques. Pide cita antes para las visitas guiadas.
+
+### ¿Qué rutas a pie hay en Villanueva de Oscos?
+La Ruta de los Bosques, la Senda Verde del Agüeira, la Ruta del Silencio y la del Carbayal de Salgueiras, entre otras. La más corta es la de As Zarras: 3,5 km, desde Santa Eufemia. La más exigente es la del Silencio, con dificultad alta. Antes de salir, mira el estado del camino y el tiempo.
 
 ### ¿Cómo se ve Villanueva de Oscos en 3D?
-Entra en Villanueva de Oscos 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, mirar alrededor, ver el pueblo desde el aire y elegir dónde bajar. Es gratis y no hay que instalar nada.
-
-### ¿Qué se puede visitar en el paseo virtual?
-El exterior del monasterio de Santa María y de su iglesia, el Ayuntamiento y las calles del pueblo.
+Entra en Villanueva de Oscos 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, ver el pueblo desde el aire y elegir dónde bajar. Se ven por fuera el monasterio, su iglesia y el Ayuntamiento. El modelo sigue en construcción y muchas fachadas son orientativas. Es gratis y no hay que instalar nada.
 
 ### ¿Es una web oficial?
-No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. Para horarios y visitas, consulta con el Ayuntamiento.
+No. Es un proyecto personal hecho con datos abiertos, y las fachadas son una recreación orientativa. La web oficial del Ayuntamiento es villanuevadeoscos.es. Para horarios y visitas, consulta allí o llama al 985 626 219.
