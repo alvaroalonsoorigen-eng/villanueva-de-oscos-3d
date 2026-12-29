@@ -1,0 +1,177 @@
+{
+ "nombre": "Villanueva de Oscos",
+ "clave": "villanueva-de-oscos-3d",
+ "color": "#3f6472",
+ "carpeta": "que-ver-en-villanueva-de-oscos",
+ "titulo": "Qué ver en Villanueva de Oscos: guía y paseo en 3D",
+ "descripcion": "Qué ver en Villanueva de Oscos (Asturias): monasterio de Santa María, iglesia, Ecomuseo del Pan, fiestas y paseo virtual en 3D por el pueblo.",
+ "entradilla": "Villanueva de Oscos es un concejo del occidente de Asturias, en la comarca de Los Oscos, dentro de la reserva de la biosfera Río Eo, Oscos y Tierras de Burón. Estos son sus lugares principales. Los que tienen enlace te dejan delante, en el paseo en 3D, desde el móvil o el ordenador.",
+ "lugares": [
+  {
+   "id": "monasterio-de-santa-maria",
+   "h": "Monasterio de Santa María",
+   "pos": "8,-3,0&yaw=-34&pitch=8",
+   "alt": "Monasterio de Santa María recreado en 3D",
+   "tipo": "LandmarksOrHistoricalBuildings",
+   "t": [
+    "Es el monumento principal del concejo. Conserva una iglesia románica del siglo XIII, un sepulcro medieval y un patio interior, según Turismo Asturias."
+   ],
+   "corto": "Monasterio"
+  },
+  {
+   "id": "iglesia-de-santa-maria",
+   "h": "Iglesia de Santa María",
+   "pos": "27,-77,0&yaw=-107&pitch=8",
+   "alt": "Iglesia de Santa María recreado en 3D",
+   "tipo": "Church",
+   "t": [
+    "Es la iglesia del monasterio, de origen románico."
+   ],
+   "corto": "Santa María"
+  },
+  {
+   "id": "ayuntamiento",
+   "h": "Ayuntamiento",
+   "pos": "-40,-32,0&yaw=158&pitch=8",
+   "alt": "Ayuntamiento recreado en 3D",
+   "tipo": "CityHall",
+   "t": [
+    "La casa consistorial está en el centro del pueblo."
+   ],
+   "corto": "Ayuntamiento"
+  },
+  {
+   "id": "ecomuseo-del-pan",
+   "h": "Ecomuseo del Pan",
+   "pos": "",
+   "alt": "Ecomuseo del Pan recreado en 3D",
+   "tipo": "TouristAttraction",
+   "t": [
+    "Está en la aldea de Santa Eufemia, en el mismo concejo."
+   ],
+   "corto": "Ecomuseo"
+  }
+ ],
+ "preguntas": [
+  [
+   "¿Dónde está Villanueva de Oscos?",
+   "En el occidente de Asturias, en la comarca de Los Oscos, a unos 185 km de Oviedo."
+  ],
+  [
+   "¿Cuántos habitantes tiene Villanueva de Oscos?",
+   "247 habitantes a 1 de enero de 2026, según el INE (Instituto Nacional de Estadística)."
+  ],
+  [
+   "¿Qué fiestas hay en Villanueva de Oscos?",
+   "En Semana Santa se celebra el Viacrucis Viviente, y en agosto la Festa dos Frailes, con mercado tradicional y actividades en el monasterio."
+  ],
+  [
+   "¿Cómo se ve Villanueva de Oscos en 3D?",
+   "Entra en Villanueva de Oscos 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, mirar alrededor, ver el pueblo desde el aire y elegir dónde bajar. Es gratis y no hay que instalar nada."
+  ],
+  [
+   "¿Qué se puede visitar en el paseo virtual?",
+   "El exterior del monasterio de Santa María y de su iglesia, el Ayuntamiento y las calles del pueblo."
+  ],
+  [
+   "¿Es una web oficial?",
+   "No. Es un proyecto personal hecho con datos abiertos. Las fachadas son una recreación orientativa. Para horarios y visitas, consulta con el Ayuntamiento."
+  ]
+ ],
+ "fuentes": [
+  [
+   "Turismo Asturias: monasterio de Santa María",
+   "https://www.turismoasturias.es/es/descubre/cultura/patrimonio-religioso/santa-maria-de-villanueva"
+  ],
+  [
+   "Turismo Asturias: Villanueva de Oscos",
+   "https://www.turismoasturias.es/es/descubre/donde-ir/municipios/villanueva-de-oscos"
+  ],
+  [
+   "Wikipedia: Villanueva de Oscos",
+   "https://es.wikipedia.org/wiki/Villanueva_de_Oscos"
+  ],
+  [
+   "INE: población por municipio, 1 de enero de 2026",
+   "https://www.ine.es/jaxiT3/Tabla.htm?t=2886"
+  ]
+ ],
+ "geo": [
+  43.3114,
+  -6.9863
+ ],
+ "region": "Asturias",
+ "mismo": [
+  "https://es.wikipedia.org/wiki/Villanueva_de_Oscos",
+  "https://www.wikidata.org/wiki/Q240729"
+ ],
+ "datos": [
+  [
+   "Habitantes",
+   "247"
+  ],
+  [
+   "Comarca",
+   "Los Oscos"
+  ],
+  [
+   "Festa dos Frailes",
+   "Agosto"
+  ],
+  [
+   "Desde Oviedo",
+   "185 km"
+  ]
+ ],
+ "comarca": "Los Oscos, Asturias",
+ "autor": {
+  "@type": "Person",
+  "@id": "https://alvaroalonsoorigen-eng.github.io/#alvaro-alonso",
+  "name": "Álvaro Alonso Candial",
+  "url": "https://www.linkedin.com/in/alvaroalonso227",
+  "sameAs": [
+   "https://www.linkedin.com/in/alvaroalonso227",
+   "https://github.com/alvaroalonsoorigen-eng"
+  ]
+ },
+ "proyecto": {
+  "id": "villanueva-de-oscos-en-3d",
+  "h": "Villanueva de Oscos en 3D: así es el paseo virtual",
+  "t": [
+   "Villanueva de Oscos 3D es un paseo virtual gratuito por Villanueva de Oscos (Asturias). Se recorre a pie, a la altura de los ojos, o se ve desde el aire, en el navegador del móvil o del ordenador y sin instalar nada.",
+   "Las plantas de los edificios son las del Catastro, y las alturas y el relieve salen del Instituto Geográfico Nacional. Es una primera versión: las fachadas son orientativas y se irán detallando."
+  ],
+  "ficha": [
+   [
+    "Qué es",
+    "Recreación en 3D del pueblo, para recorrer a pie"
+   ],
+   [
+    "Precio",
+    "Gratis, sin registro"
+   ],
+   [
+    "Funciona en",
+    "Navegador de móvil, tableta y ordenador"
+   ],
+   [
+    "Publicado",
+    "29 de diciembre de 2026"
+   ],
+   [
+    "Autor",
+    "Álvaro Alonso Candial"
+   ],
+   [
+    "Datos",
+    "Catastro, Instituto Geográfico Nacional y OpenStreetMap"
+   ]
+  ]
+ },
+ "seo": {
+  "titulo": "Villanueva de Oscos en 3D: paseo virtual por el pueblo",
+  "h1": "Villanueva de Oscos en 3D: un paseo virtual por el pueblo, en Asturias",
+  "descripcion": "Villanueva de Oscos en 3D: pasea a pie por el pueblo y su monasterio de Santa María desde el móvil o el ordenador. Gratis y sin instalar nada.",
+  "publicado": "2026-12-29"
+ }
+}

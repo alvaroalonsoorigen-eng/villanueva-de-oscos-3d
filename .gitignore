@@ -1,0 +1,8 @@
+.DS_Store
+node_modules
+dist/
+data/raw/
+__pycache__/
+*.tsbuildinfo
+versiones/
+Villanueva de Oscos 3D.html

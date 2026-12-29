@@ -1,0 +1,24 @@
+{
+ "name": "Villanueva de Oscos 3D",
+ "short_name": "Oscos 3D",
+ "description": "Villanueva de Oscos en 3D: pasea a pie por el pueblo y su monasterio de Santa María desde el móvil o el ordenador. Gratis y sin instalar nada.",
+ "lang": "es",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#cfd9e2",
+ "theme_color": "#3f6472",
+ "icons": [
+  {
+   "src": "icono-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

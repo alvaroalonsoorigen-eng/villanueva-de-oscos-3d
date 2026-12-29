@@ -1,0 +1,19 @@
+{
+  "nombre": "Villanueva de Oscos",
+  "casco": {
+    "sur": 43.3066,
+    "norte": 43.3162,
+    "oeste": -6.9928,
+    "este": -6.9798
+  },
+  "entorno": {
+    "sur": 43.2754,
+    "norte": 43.3474,
+    "oeste": -7.0343,
+    "este": -6.9383
+  },
+  "origen": {
+    "lat": 43.3114,
+    "lon": -6.9863
+  }
+}
