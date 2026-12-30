@@ -8,6 +8,7 @@ import { mallaEdificios } from './edificios';
 import { mallaMobiliario } from './mobiliario';
 import { mallaRio } from './rio';
 import { suelosPropios } from './propio';
+import { arbolesFuera } from './mastiles';
 import { mallaTapias } from './tapias';
 import { mallaCasco, mallaEntorno } from './terreno';
 import { pisable } from './pisos';
@@ -29,7 +30,7 @@ export function cocer(d: Datos, aviso: (t: string) => void) {
   const suelo = (x: number, z: number) => alturaSuelo(d, x, z);
   const urb = mallaUrbano(d, suelo), ed = mallaEdificios(d.edificios, suelo, d, pisable([mallaCalles(d), urb.malla], suelo)), tap = mallaTapias(d, suelo), mob = mallaMobiliario(d, suelo);
   const abre = montaAnexos(d, pisable([mallaCalles(d), urb.malla], suelo), mob);
-  const troncos = (d.arboles ?? []).filter((q) => q[3] !== 5).flatMap(([x, z]) => { const r = 0.25; return [x - r, z - r, x + r, z - r, x + r, z - r, x + r, z + r, x + r, z + r, x - r, z + r, x - r, z + r, x - r, z - r]; });
+  const troncos = arbolesFuera(d.arboles ?? []).filter((q) => q[3] !== 5).flatMap(([x, z]) => { const r = 0.25; return [x - r, z - r, x + r, z - r, x + r, z - r, x + r, z + r, x + r, z + r, x - r, z + r, x - r, z + r, x - r, z - r]; });
   const segs = new Float32Array([...[...ed.segmentos, ...tap.segmentos, ...urb.segmentos, ...mob.segmentos].flat(), ...troncos]);
   const sacos = new Map<string, Saco>(), finos = new Map<string, Saco>();
   // Fuera del alcance del paseo los caminos ya salen en la foto aérea: allí sobran los arcenes y, muy lejos, el firme entero.

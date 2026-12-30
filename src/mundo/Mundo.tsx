@@ -11,6 +11,8 @@ import { cargarFina, cargarNitidas, comunes, materialMuros, type Materiales } fr
 import type { Segmento } from './edificios';
 import { cargarCelda, cargarZona, malla, type Lejania, type Pieza, type Pueblo } from './cocido';
 import { Jugador } from './Jugador';
+import { Banderas } from './Banderas';
+import { arbolesFuera, VERDE } from './mastiles';
 import { comunes as mataComun, Matas } from './verde/Matas';
 
 const Efectos = lazy(() => import('./Efectos').then((m) => ({ default: m.Efectos })));
@@ -213,7 +215,7 @@ export function Mundo({ datos, mats, pueblo }: { datos: Datos; mats: Materiales;
     tira(); tira(); return () => { fin = true; clearInterval(vigila); llegando = false; pendiente = 0; aviso.remove(); };
   }, [fijas, M, pueblo, invalidate, camera, gl]);
 
-  const arboles = useMemo(() => deMoyuela(datos.arboles ?? []), [datos]);
+  const arboles = useMemo(() => [...deMoyuela(arbolesFuera(datos.arboles ?? [])), ...VERDE], [datos]);
 
   return (
     <>
@@ -230,6 +232,7 @@ export function Mundo({ datos, mats, pueblo }: { datos: Datos; mats: Materiales;
       <Arboles lista={arboles} suelo={suelo} />
       <Matas lista={pueblo.matas} suelo={suelo} traduce={mataComun} />
       {yerba && <Matas lista={yerba} suelo={suelo} traduce={mataComun} />}
+      <Banderas />
       <AltaDefinicion datos={datos} />
       <Calidad />
       <Recupera />

@@ -180,9 +180,39 @@ Sup mampuesto(vec3 c, vec4 a, vec3 w) {
   s.rel = vec3(0.5 - 0.17 * normalize(mr + 1e-4) * (1. - smoothstep(0.01, 0.06, dj)) * nit * vec2(-1.) * pz, 0.7 + 0.25 * pz); s.fuerza = 1.1;
   return s;
 }
+// Pizarra del Ayuntamiento: 61, muro de lajas; 62, cubierta (a.w es el factor de la pendiente); 63, enlosado de piezas irregulares.
+Sup pizarra(vec3 c, vec4 a, vec3 w, float tipo) {
+  Sup s; s.met = 0.; s.fuerza = 0.9; s.rug = 0.86; vec2 q = a.xy;
+  if (tipo > 62.5) {
+    q = w.xz; s.uv = q / 1.3; float fb = max(fwidth(q.x), fwidth(q.y)), nit = smoothstep(0.25, 0.05, fb), md = 9., bo = 9.; vec2 p = q / vec2(0.5, 0.42) + 0.12 * vec2(ruido(q * 5.), ruido(q * 5. + 9.)), b = floor(p), f = p - b, mr = vec2(0.), mg = vec2(0.);
+    for (int j = -1; j <= 1; j++) for (int i = -1; i <= 1; i++) { vec2 g = vec2(float(i), float(j)), r = g + 0.1 + 0.8 * h22(b + g) - f; float d = dot(r, r); if (d < md) { md = d; mr = r; mg = g; } }
+    for (int j = -1; j <= 1; j++) for (int i = -1; i <= 1; i++) { vec2 g = vec2(float(i), float(j)), r = g + 0.1 + 0.8 * h22(b + g) - f, k = r - mr; if (dot(k, k) > 1e-4) bo = min(bo, dot(0.5 * (mr + r), normalize(k))); }
+    vec2 id = b + mg; float r1 = h21(id + 1.7), r2 = h21(id + 9.3), pz = smoothstep(0.03 - fb, 0.055 + fb, bo + 0.02 * (ruido(q * 23.) - 0.5));
+    vec3 to = mix(vec3(0.72, 0.76, 0.8), vec3(1.14, 1.13, 1.1), r1); to = mix(to, vec3(1.18, 0.96, 0.76), step(0.74, r2)); to = mix(to, vec3(1.12, 0.86, 0.8), step(r2, 0.07));
+    vec3 cl = c * to * (0.8 + 0.3 * ruido(q * 6. + r1 * 30.)) * mix(vec3(1.), grano(s.uv + r1 * 3., 8., 0.6), nit), mo = vec3(0.4, 0.37, 0.32) * (0.75 + 0.35 * ruido(q * 11.));
+    s.c = mix(mix(c, mo, 0.12), mix(mo, cl, pz), nit) * (0.86 + 0.24 * nubes(q * 0.5)); s.rel = vec3(0.5 + 0.14 * normalize(mr + 1e-4) * (1. - smoothstep(0.05, 0.14, bo)) * nit, 0.85); return s;
+  }
+  if (tipo > 61.5) {
+    float y = q.y * a.w, fi = floor(y / 0.19), fy = fract(y / 0.19) * 0.19, an = 0.2 + 0.05 * h21(vec2(fi, 3.)), uu = q.x / an + h21(vec2(fi, 7.)) * 5., k = floor(uu), fx = fract(uu) * an, fb = max(fwidth(q.x), fwidth(y)) * 0.7, nit = smoothstep(0.12, 0.03, fb), r1 = h21(vec2(k, fi) + 1.7), r2 = h21(vec2(k, fi) + 9.1);
+    float ju = smoothstep(0.003 - fb, 0.008 + fb, min(fx, an - fx)), pie = smoothstep(0., 0.02 + fb, fy - 0.012 * r2);
+    vec3 cl = c * mix(vec3(0.8, 0.82, 0.86), vec3(1.16, 1.15, 1.12), r1) * mix(vec3(1.), vec3(1.08, 1.03, 0.9), step(0.85, r2)) * (0.88 + 0.24 * ruido(vec2(q.x * 7., y * 3.)));
+    s.c = mix(c, cl * mix(0.5, 1., ju) * mix(0.52, 1., pie), nit) * (0.86 + 0.26 * nubes(vec2(q.x, y) * 0.5)); s.uv = vec2(q.x, y); s.rel = vec3(0.5 + 0.12 * (r1 - 0.5) * nit, 0.5 + 0.1 * (r2 - 0.5) * nit, 0.7); s.rug = 0.68; return s;
+  }
+  // Lajas: grupos de 20 cm con tres hiladas de grueso desigual, algo onduladas, a hueso.
+  float v = q.y + 0.05 * (ruido(q * vec2(1.3, 1.6)) - 0.5) + 0.006 * (ruido(q * vec2(9., 5.)) - 0.5), gr = floor(v / 0.2), y = v - gr * 0.2, c1 = 0.028 + 0.055 * h21(vec2(gr, 1.)), c2 = c1 + 0.03 + 0.05 * h21(vec2(gr, 2.));
+  float n0 = y < c1 ? 0. : y < c2 ? 1. : 2., y0 = n0 < 0.5 ? 0. : n0 < 1.5 ? c1 : c2, y1 = n0 < 0.5 ? c1 : n0 < 1.5 ? c2 : 0.2, fila = gr * 3. + n0, an = 0.24 + 0.6 * h21(vec2(fila, 3.)), uu = q.x / an + 9. * h21(vec2(fila, 7.)), k = floor(uu), j0 = k + 0.42 * (h21(vec2(k, fila)) - 0.5), j1 = k + 1. + 0.42 * (h21(vec2(k + 1., fila)) - 0.5);
+  if (uu < j0) { k -= 1.; j1 = j0; j0 = k + 0.42 * (h21(vec2(k, fila)) - 0.5); } else if (uu > j1) { k += 1.; j0 = j1; j1 = k + 1. + 0.42 * (h21(vec2(k + 1., fila)) - 0.5); }
+  vec2 id = vec2(k, fila), bo = vec2(min(uu - j0, j1 - uu) * an, min(y - y0, y1 - y)); float fb = max(fwidth(q.x), fwidth(q.y)) * 0.7, nit = smoothstep(0.07, 0.012, fb), r1 = h21(id + 1.7), r2 = h21(id + 9.3), r3 = h21(id + 4.1);
+  float pz = smoothstep(0.002 - fb * 0.6, 0.009 + fb, min(bo.x * 0.7, bo.y) + 0.006 * (ruido(q * vec2(30., 60.)) - 0.35));
+  vec3 to = mix(vec3(0.66, 0.7, 0.76), vec3(1.2, 1.2, 1.2), r1); to = mix(to, vec3(1.22, 1.04, 0.84), step(0.7, r2)); to = mix(to, vec3(1.12, 0.84, 0.66), step(0.93, r2)); to = mix(to, vec3(0.5, 0.52, 0.56), step(r3, 0.12));
+  vec2 dx = dFdx(q) / 1.1, dy = dFdy(q) / 1.1; vec3 g = max(granoSillar(q / 1.1 + vec2(r2, r1) * 7., 0., dx, dy), vec3(0.4)), cl = c * to * mix(vec3(1.), g, 0.7) * (0.82 + 0.34 * ruido(vec2(q.x * 5., q.y * 40.) + r1 * 20.));
+  s.c = mix(c * (0.6 + 0.2 * ruido(q * vec2(1.5, 9.))), mix(c * vec3(0.2, 0.19, 0.18), cl, pz), nit) * (0.84 + 0.28 * nubes(q * 0.4)); float h = q.y - a.w; s.c *= mix(0.72, 1., smoothstep(-0.05, 0.4, h - 0.2 * ruido(q * 3.)));
+  s.uv = q / 1.1; s.rel = vec3(0.5 + 0.16 * (r3 - 0.5) * nit, 0.5 + 0.34 * nit * (y - y0 < 0.012 ? -1. : y1 - y < 0.012 ? 1. : 0.) + 0.1 * (r2 - 0.5) * nit, 0.9); s.fuerza = 1.1; return s;
+}
 Sup superficie(vec3 c, vec4 a, vec3 w, vec3 n) {
   Sup s; s.c = c; s.rel = vec3(0.5, 0.5, 0.9); s.fuerza = 0.; s.rug = 0.9; s.met = 0.; s.uv = vec2(0.);
   float tipo = floor(a.z + 0.5);
+  if (tipo > 60.5) return pizarra(c, a, w, tipo);
   if (tipo > 51.5) return mampuesto(c, a, w);
   if (tipo > 40.5) return iglesia(c, a, w, n, tipo);
   if (tipo > 0.5) {
@@ -522,7 +552,7 @@ export function materialMuros(mats: Materiales, capa = 0) {
       .replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>\nif (sup.fuerza > 0.) normal = relieve(normal, -vViewPosition, sup.uv, sup.rel, sup.fuerza);');
   };
   if (TACTIL) m.defines = { ...m.defines, LIGERO: '' };
-  m.customProgramCacheKey = () => 'muros9';
+  m.customProgramCacheKey = () => 'muros10';
   return m;
 }
 
