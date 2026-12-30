@@ -21,7 +21,7 @@ export const PUEBLO: {
   lugares: [
     { nombre: 'Monasterio de Santa María', que: 'El corazón del pueblo', x: 8, z: -3, yaw: -34, pitch: 8 },
     { nombre: 'Iglesia de Santa María', que: 'Junto al monasterio', x: 27, z: -77, yaw: -107, pitch: 8 },
-    { nombre: 'Ayuntamiento', que: 'En el centro', x: -40, z: -32, yaw: 158, pitch: 8 },
+    { nombre: 'Ayuntamiento', que: 'En el centro', x: -34.2, z: -20.5, yaw: 124, pitch: 21 },
   ],
   fino: { calles: /^$/, puntos: [[8, -3], [27, -77], [-40, -32]] },
   firmes: [],
