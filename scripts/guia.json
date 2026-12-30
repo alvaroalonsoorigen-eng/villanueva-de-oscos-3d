@@ -182,6 +182,63 @@
     "Desde Oviedo son unos 165 km por la autovía del Cantábrico (A-8) y Vegadeo. En transporte público, confirma líneas, días y horarios antes de viajar."
    ],
    "corto": "Cómo llegar"
+  },
+  {
+   "h": "El sello de Villanueva de Oscos en 1876",
+   "corto": "Sello",
+   "t": [
+    "El Ayuntamiento estampó su sello dos veces en una hoja y anotó que no había conocimiento de que el concejo hubiera usado otro «desde el año de 1845», aunque la última cifra se lee con dudas. La hoja se conserva en el Archivo Histórico Nacional."
+   ],
+   "notas": [
+    [
+     "Qué se ve en el original",
+     "Una cruz y el texto «Ayuntamiento Constitucional, Villanueva de Oscos», con la primera palabra abreviada. La segunda mitad está escrita en sentido contrario: es así en el sello."
+    ],
+    [
+     "Qué es interpretación",
+     "El acabado limpio del grabado. La zona gastada de «Villanueva» se ha leído comparando las dos estampaciones, y cada letra está donde aparece en ellas."
+    ],
+    [
+     "Qué cruz es",
+     "El documento no lo dice. Por sus remates en trébol recuerda a la Cruz de la Victoria, pero es una hipótesis."
+    ]
+   ],
+   "telas": {
+    "id": "escudo-actual",
+    "h": "El escudo que usa hoy",
+    "t": [
+     "Es el que el Ayuntamiento lleva en su web. Según la Federación Asturiana de Concejos, está «en uso sin sanción legal ni acuerdo de su corporación», así que no se puede llamar oficial.",
+     "No hemos encontrado ninguna bandera propia de Villanueva de Oscos."
+    ],
+    "figuras": [
+     [
+      "escudo-de-villanueva-de-oscos",
+      "Escudo de Villanueva de Oscos",
+      "Escudo en uso",
+      "Dibujo de SanchoPanzaXXI, CC BY-SA 4.0"
+     ]
+    ]
+   },
+   "id": "sello-y-escudo",
+   "pos": "",
+   "alt": "",
+   "tipo": "",
+   "figuras": [
+    [
+     "trazado-1876",
+     900,
+     "Trazado de la tinta del sello de 1876",
+     "La tinta de 1876",
+     "Trazado del original"
+    ],
+    [
+     "sello-1876",
+     900,
+     "Interpretación digital del sello de Villanueva de Oscos de 1876",
+     "El sello redibujado",
+     "Interpretación digital"
+    ]
+   ]
   }
  ],
  "preguntas": [
@@ -212,6 +269,10 @@
   [
    "¿Cómo se ve Villanueva de Oscos en 3D?",
    "Entra en Villanueva de Oscos 3D desde el navegador y pulsa «Entrar en el pueblo». Puedes andar por las calles, ver el pueblo desde el aire y elegir dónde bajar. Se ven por fuera el monasterio, su iglesia y el Ayuntamiento. El modelo sigue en construcción y muchas fachadas son orientativas. Es gratis y no hay que instalar nada."
+  ],
+  [
+   "¿Tiene Villanueva de Oscos escudo o bandera?",
+   "El Ayuntamiento usa un escudo, pero sin aprobación oficial, según la Federación Asturiana de Concejos. No hemos encontrado ninguna bandera. Se conserva su sello de 1876, con una cruz, en el Archivo Histórico Nacional."
   ],
   [
    "¿Es una web oficial?",
@@ -282,6 +343,18 @@
   [
    "Wikipedia: Villanueva de Oscos",
    "https://es.wikipedia.org/wiki/Villanueva_de_Oscos"
+  ],
+  [
+   "Archivo Histórico Nacional (Ministerio de Cultura): sello del Ayuntamiento de Villanueva de Oscos, 1876, SIGIL-TINTA_OVIEDO,14,N.75",
+   "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4533734"
+  ],
+  [
+   "Federación Asturiana de Concejos: Villanueva de Oscos",
+   "https://facc.info/villanueva-de-oscos/"
+  ],
+  [
+   "Dibujo del escudo de Villanueva de Oscos, de SanchoPanzaXXI, Wikimedia Commons, CC BY-SA 4.0",
+   "https://commons.wikimedia.org/wiki/File:Escudo_de_Villanueva_de_Oscos.svg"
   ]
  ],
  "geo": [
