@@ -10,11 +10,12 @@ import { alero } from './edificios';
 import { prisma } from './piezas';
 import { MAT, matiz } from './malla';
 import { suelosAyuntamiento } from './ayuntamiento';
+import { suelosMonasterio } from './lugares/monasterio';
 import JUNTAS0 from './rendijas.json';
 const JUNTAS = JUNTAS0 as { ids: string[]; a: number[]; b: number[] }[];
 
 /** Suelos elevados propios del pueblo: se registran antes que nada. */
-export function suelosPropios(d: Datos) { suelosAyuntamiento(d); }
+export function suelosPropios(d: Datos) { suelosAyuntamiento(d); suelosMonasterio(d); }
 
 let pendiente: (() => void) | null = null;
 /** Cables, farolas, placas y contenedores: se dibujan detrás de las fachadas, para conocer sus huecos. Lo llama mallaMobiliario. */

@@ -9,6 +9,7 @@ import { Arboles } from './verde/Arboles';
 import { deMoyuela } from './verde/traduce';
 import { cargarFina, cargarNitidas, comunes, materialMuros, type Materiales } from './aparejo';
 import type { Segmento } from './edificios';
+import { paso } from './lugares/paso';
 import { cargarCelda, cargarZona, malla, type Lejania, type Pieza, type Pueblo } from './cocido';
 import { Jugador } from './Jugador';
 import { Banderas } from './Banderas';
@@ -157,7 +158,7 @@ export function Mundo({ datos, mats, pueblo }: { datos: Datos; mats: Materiales;
     const suelo = (x: number, z: number) => alturaSuelo(datos, x, z), segs: Segmento[] = [];
     for (let k = 0; k < pueblo.segs.length; k += 4) segs.push([pueblo.segs[k], pueblo.segs[k + 1], pueblo.segs[k + 2], pueblo.segs[k + 3]]);
     const paredes = new Paredes(segs), plantas = datos.edificios.map((e) => ({ p: e.p, b: caja(e.p) }));
-    const enEdificio = (x: number, z: number) => plantas.some((q) => x >= q.b.x0 && x <= q.b.x1 && z >= q.b.z0 && z <= q.b.z1 && dentro(x, z, q.p));
+    const enEdificio = (x: number, z: number) => !paso(x, z) && plantas.some((q) => x >= q.b.x0 && x <= q.b.x1 && z >= q.b.z0 && z <= q.b.z1 && dentro(x, z, q.p));
     const libre = (x: number, z: number): [number, number] => {
       for (let r = 0; r < 60; r += 0.5) for (let a = 0; a < 16; a++) {
         const px = x + r * Math.cos((a / 16) * Math.PI * 2), pz = z + r * Math.sin((a / 16) * Math.PI * 2);

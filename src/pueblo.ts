@@ -19,8 +19,8 @@ export const PUEBLO: {
   saltos: 'el monasterio, la iglesia, el Ayuntamiento y otras calles',
   inicio: { x: 8, z: -3, yaw: -34, pitch: 8 },
   lugares: [
-    { nombre: 'Monasterio de Santa María', que: 'El corazón del pueblo', x: 8, z: -3, yaw: -34, pitch: 8 },
-    { nombre: 'Iglesia de Santa María', que: 'Junto al monasterio', x: 27, z: -77, yaw: -107, pitch: 8 },
+    { nombre: 'Monasterio de Santa María', que: 'El corazón del pueblo', x: 17, z: -22.5, yaw: -50, pitch: 14 },
+    { nombre: 'Iglesia de Santa María', que: 'Junto al monasterio', x: 13, z: -52, yaw: -62, pitch: 10 },
     { nombre: 'Ayuntamiento', que: 'En el centro', x: -34.2, z: -20.5, yaw: 124, pitch: 21 },
   ],
   fino: { calles: /^$/, puntos: [[8, -3], [27, -77], [-40, -32]] },

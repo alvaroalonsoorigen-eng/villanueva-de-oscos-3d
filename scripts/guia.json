@@ -10,7 +10,7 @@
   {
    "id": "monasterio-de-santa-maria",
    "h": "Monasterio de Santa María",
-   "pos": "8,-3,0&yaw=-34&pitch=8",
+   "pos": "17,-22.5,0&yaw=-50&pitch=14",
    "alt": "Monasterio de Santa María de Villanueva de Oscos recreado en 3D",
    "tipo": "LandmarksOrHistoricalBuildings",
    "t": [
@@ -23,7 +23,7 @@
   {
    "id": "iglesia-de-santa-maria",
    "h": "Iglesia de Santa María",
-   "pos": "27,-77,0&yaw=-107&pitch=8",
+   "pos": "13,-52,0&yaw=-62&pitch=10",
    "alt": "Iglesia de Santa María de Villanueva de Oscos recreada en 3D",
    "tipo": "Church",
    "t": [
